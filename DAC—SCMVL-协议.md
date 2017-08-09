@@ -12,7 +12,7 @@
 ##### Map 对象类型
 
 
-## DAC 客户端到服务器端的数据格式
+## DAC: Client to server data protocol
 ### Data Type
 Json
 ### Data Format
@@ -23,24 +23,24 @@ Json
   C: ? number,
 }
 ```
-##### D: Server method path
+#### D: Server method path
 Definition
 ```text
 D ::= <TargetName-MethodName>
 TargetName ::= [_a-zA-Z]{1, 512}
 MethodName ::= [a-zA-Z]{1, 512}
 ```
-##### A: Method Arguments
-##### C: Callback Handler
+#### A: Method Arguments
+#### C: Callback Handler
 Definition:
 ```text
 C ::= 1 - (2^53-1)
 ```
 
-## SCMVL 服务器端到客户端的数据格式
-#### 数据类型 
+## SCMVL Server to client data protocol
+### 数据类型 
 Json
-#### 数据格式
+### 数据格式
 ```javascript
 {
   S: ? boolean,
