@@ -19,20 +19,21 @@ Json
 ```javascript
 {
   D: string,
-  A: Array<number|string|boolean|Date|Array<number|string|boolean|Date>|HashMap>,
-  C: number,
+  A: ? Array<number|string|boolean|Date|Array<number|string|boolean|Date>|HashMap>,
+  C: ? number,
 }
 ```
-## SCMV 服务器端到客户端的数据格式
+## SCMVL 服务器端到客户端的数据格式
 #### 数据类型 
 Json
 #### 数据格式
 ```javascript
 {
-  S: boolean,
-  C: number,
+  S: ? boolean,
+  C: ? number,
   M: string,
-  V: number|string|boolean|Date|Array<number|string|boolean|Date>|Object
+  V: ? number|string|boolean|Date|Array<number|string|boolean|Date>|Object,
+  L: ? string
 }
 ```
 
