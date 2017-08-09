@@ -37,10 +37,10 @@ C ::= 1 - (2^53-1)
 ```
 #### A: Method Arguments
 
-## SCMVL Server to client data protocol
-### 数据类型 
+## SCMVL: Server to client data protocol
+### Data Type 
 Json
-### 数据格式
+### Data Format
 ```javascript
 {
   S: ? boolean,
