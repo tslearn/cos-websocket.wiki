@@ -23,9 +23,14 @@ Json
   C: ? number,
 }
 ```
-###### D
-###### A
-###### C
+###### D 服务器目的地址
+D ::= <TargetName-MethodName>
+TargetName ::= [_a-zA-Z]{1, 512}
+MethodName ::= [a-zA-Z]{1, 512}
+
+###### A 调用参数
+###### C 回调参数
+取值范围 [1, 2^53-1] 
 
 ## SCMVL 服务器端到客户端的数据格式
 #### 数据类型 
