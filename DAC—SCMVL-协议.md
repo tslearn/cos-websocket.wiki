@@ -13,9 +13,9 @@
 
 
 ## DAC 客户端到服务器端的数据格式
-### 数据类型 
+### Data Type
 Json
-### 数据格式
+### Data Format
 ```javascript
 {
   D: string,
@@ -23,16 +23,16 @@ Json
   C: ? number,
 }
 ```
-##### D 服务器目的地址
-定义如下
+##### D: Server method path
+Definition
 ```text
 D ::= <TargetName-MethodName>
 TargetName ::= [_a-zA-Z]{1, 512}
 MethodName ::= [a-zA-Z]{1, 512}
 ```
-##### A 调用参数
-##### C 回调参数
-定义如下
+##### A: Method Arguments
+##### C: Callback Handler
+Definition:
 ```text
 C ::= 1 - (2^53-1)
 ```
