@@ -24,16 +24,16 @@ Json
 }
 ```
 #### D: Server method path
-Definition
 ```text
+Definition:
 D ::= <TargetName-MethodName>
 TargetName ::= [_a-zA-Z]{1, 512}
 MethodName ::= [a-zA-Z]{1, 512}
 ```
 #### A: Method Arguments
 #### C: Callback Handler
-Definition:
 ```text
+Definition:
 C ::= 1 - (2^53-1)
 ```
 
